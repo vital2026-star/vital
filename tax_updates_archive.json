@@ -1,7 +1,128 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "count": 40,
   "archives": [
+    {
+      "date": "2026-12-07",
+      "juris": "英国",
+      "title": "VAT Assessments and Error Correction",
+      "summary": "来源：英国税务及海关总署 HMRC·最新动态。点击原文查阅全文。",
+      "tags": [
+        "HMRC",
+        "英国"
+      ],
+      "url": "https://www.gov.uk/hmrc-internal-manuals/vat-assessments-and-error-correction"
+    },
+    {
+      "date": "2026-12-07",
+      "juris": "英国",
+      "title": "Shares and Assets Valuation Manual",
+      "summary": "来源：英国税务及海关总署 HMRC·最新动态。点击原文查阅全文。",
+      "tags": [
+        "HMRC",
+        "英国"
+      ],
+      "url": "https://www.gov.uk/hmrc-internal-manuals/shares-and-assets-valuation-manual"
+    },
+    {
+      "date": "2026-12-07",
+      "juris": "美国",
+      "title": "Interest rates increase for the first quarter of 2027",
+      "summary": "来源：美国国税局 IRS·新闻稿。点击原文查阅全文。",
+      "tags": [
+        "IRS",
+        "美国"
+      ],
+      "url": "https://www.irs.gov/newsroom/interest-rates-increase-for-the-first-quarter-of-2027"
+    },
+    {
+      "date": "2026-12-07",
+      "juris": "美国",
+      "title": "IRS reminder: Saver’s Match begins in 2027",
+      "summary": "来源：美国国税局 IRS·新闻稿。点击原文查阅全文。",
+      "tags": [
+        "IRS",
+        "美国"
+      ],
+      "url": "https://www.irs.gov/newsroom/irs-reminder-savers-match-begins-in-2027"
+    },
+    {
+      "date": "2026-12-07",
+      "juris": "美国",
+      "title": "IRS launches new mobile app, expanding digital services for taxpayers",
+      "summary": "来源：美国国税局 IRS·新闻稿。点击原文查阅全文。",
+      "tags": [
+        "IRS",
+        "美国"
+      ],
+      "url": "https://www.irs.gov/newsroom/irs-launches-new-mobile-app-expanding-digital-services-for-taxpayers"
+    },
+    {
+      "date": "2026-12-07",
+      "juris": "美国",
+      "title": "IRS announces 2027 Tax Counseling for the Elderly and Volunteer Income Tax Assistance program grants",
+      "summary": "来源：美国国税局 IRS·新闻稿。点击原文查阅全文。",
+      "tags": [
+        "IRS",
+        "美国"
+      ],
+      "url": "https://www.irs.gov/newsroom/irs-announces-2027-tax-counseling-for-the-elderly-and-volunteer-income-tax-assistance-program-grants"
+    },
+    {
+      "date": "2026-12-07",
+      "juris": "美国",
+      "title": "IRS Advisory Council issues annual public report",
+      "summary": "来源：美国国税局 IRS·新闻稿。点击原文查阅全文。",
+      "tags": [
+        "IRS",
+        "美国"
+      ],
+      "url": "https://www.irs.gov/newsroom/irs-advisory-council-issues-annual-public-report"
+    },
+    {
+      "date": "2026-12-07",
+      "juris": "美国",
+      "title": "Combined Federal, State, and Local Top Marginal Individual Income Tax Rates in 2026",
+      "summary": "来源：美国税务基金会 Tax Foundation·税制研究。点击原文查阅全文。",
+      "tags": [
+        "美国",
+        "税制研究"
+      ],
+      "url": "https://taxfoundation.org/data/all/federal/combined-federal-state-local-top-marginal-income-tax-rates-2026/"
+    },
+    {
+      "date": "2026-12-07",
+      "juris": "美国",
+      "title": "Abolishing Stamp Duty Land Tax Would Boost Local Housing Supply and Transactions Across England",
+      "summary": "来源：美国税务基金会 Tax Foundation·税制研究。点击原文查阅全文。",
+      "tags": [
+        "美国",
+        "税制研究"
+      ],
+      "url": "https://taxfoundation.org/research/all/eu/stamp-duty-land-tax-england-housing-supply/"
+    },
+    {
+      "date": "2026-12-07",
+      "juris": "中国内地",
+      "title": "2023年延续优化创新实施的税费优惠政策指引",
+      "summary": "来源：国家税务总局·政策指引库（最新发布）。点击原文查阅全文。",
+      "tags": [
+        "税务总局",
+        "指引"
+      ],
+      "url": "http://www.chinatax.gov.cn/chinatax/c102418/common_list_2023sfyhzczy.html"
+    },
+    {
+      "date": "2026-12-07",
+      "juris": "中国内地",
+      "title": "2022年新的组合式税费支持政策指引",
+      "summary": "来源：国家税务总局·政策指引库（最新发布）。点击原文查阅全文。",
+      "tags": [
+        "税务总局",
+        "指引"
+      ],
+      "url": "http://www.chinatax.gov.cn/chinatax/c102173/common_list_2022nxdzhs.html"
+    },
     {
       "date": "2026-12-06",
       "juris": "中国内地",
@@ -320,127 +441,6 @@
         "英国"
       ],
       "url": "https://www.gov.uk/government/publications/self-assessment-commercial-software-suppliers"
-    },
-    {
-      "date": "2026-12-05",
-      "juris": "英国",
-      "title": "Guidance: Import Control System 2: service availability and issues",
-      "summary": "来源：英国税务及海关总署 HMRC·最新动态。点击原文查阅全文。",
-      "tags": [
-        "HMRC",
-        "英国"
-      ],
-      "url": "https://www.gov.uk/government/publications/import-control-system-2-service-availability-and-issues"
-    },
-    {
-      "date": "2026-12-05",
-      "juris": "英国",
-      "title": "Guidance: External temporary storage facilities codes for Data Element 5/23 of the Customs Declaration Service",
-      "summary": "来源：英国税务及海关总署 HMRC·最新动态。点击原文查阅全文。",
-      "tags": [
-        "HMRC",
-        "英国"
-      ],
-      "url": "https://www.gov.uk/government/publications/external-temporary-storage-facilities-codes-for-data-element-523-of-the-customs-declaration-service"
-    },
-    {
-      "date": "2026-12-05",
-      "juris": "英国",
-      "title": "Guidance: Authorised Consignee Temporary Storage (ACTS) location codes for Data Element 5/23 of the Customs Declaration Service",
-      "summary": "来源：英国税务及海关总署 HMRC·最新动态。点击原文查阅全文。",
-      "tags": [
-        "HMRC",
-        "英国"
-      ],
-      "url": "https://www.gov.uk/government/publications/authorised-consignee-temporary-storage-acts-location-codes-for-data-element-523-of-the-customs-declaration-service"
-    },
-    {
-      "date": "2026-12-05",
-      "juris": "英国",
-      "title": "Corporate Intangibles Research and Development Manual",
-      "summary": "来源：英国税务及海关总署 HMRC·最新动态。点击原文查阅全文。",
-      "tags": [
-        "HMRC",
-        "英国"
-      ],
-      "url": "https://www.gov.uk/hmrc-internal-manuals/corporate-intangibles-research-and-development-manual"
-    },
-    {
-      "date": "2026-12-05",
-      "juris": "中国内地",
-      "title": "2019年度个人所得税综合所得年度汇算办税指引",
-      "summary": "来源：国家税务总局·政策指引库（最新发布）。点击原文查阅全文。",
-      "tags": [
-        "税务总局",
-        "指引"
-      ],
-      "url": "http://www.chinatax.gov.cn/chinatax/n363/c5147685/content.html"
-    },
-    {
-      "date": "2026-12-04",
-      "juris": "中国内地",
-      "title": "高新技术企业购置设备、器具企业所得税税前一次性扣除和100％加计扣除政策操作指南",
-      "summary": "来源：国家税务总局·政策指引库（最新发布）。点击原文查阅全文。",
-      "tags": [
-        "税务总局",
-        "指引"
-      ],
-      "url": "http://www.chinatax.gov.cn/chinatax/n810341/n810825/c101434/c5181762/content.html"
-    },
-    {
-      "date": "2026-12-04",
-      "juris": "中国内地",
-      "title": "非居民企业源泉扣缴税收指引",
-      "summary": "来源：国家税务总局·政策指引库（最新发布）。点击原文查阅全文。",
-      "tags": [
-        "税务总局",
-        "指引"
-      ],
-      "url": "http://www.chinatax.gov.cn/download/pdf/fjmqy.pdf"
-    },
-    {
-      "date": "2026-12-04",
-      "juris": "中国内地",
-      "title": "退税减税降费政策操作指南",
-      "summary": "来源：国家税务总局·政策指引库（最新发布）。点击原文查阅全文。",
-      "tags": [
-        "税务总局",
-        "指引"
-      ],
-      "url": "http://www.chinatax.gov.cn/chinatax/n810341/n810825/c101434/c5175810/content.html"
-    },
-    {
-      "date": "2026-12-04",
-      "juris": "中国内地",
-      "title": "软件企业和集成电路企业税费优惠政策指引",
-      "summary": "来源：国家税务总局·政策指引库（最新发布）。点击原文查阅全文。",
-      "tags": [
-        "税务总局",
-        "指引"
-      ],
-      "url": "http://www.chinatax.gov.cn/chinatax/n810219/n810744/c101947/common_list_rjqy.html"
-    },
-    {
-      "date": "2026-12-04",
-      "juris": "英国",
-      "title": "Transparency data: HMRC's commercial pipeline",
-      "summary": "来源：英国税务及海关总署 HMRC·最新动态。点击原文查阅全文。",
-      "tags": [
-        "HMRC",
-        "英国"
-      ],
-      "url": "https://www.gov.uk/government/publications/hmrcs-commercial-pipeline"
-    },
-    {
-      "date": "2026-12-04",
-      "juris": "美国",
-      "title": "Restoring the IRA’s Clean Energy Tax Credits Would Be Expensive and Clutter Up the Tax Code",
-      "summary": "来源：美国税务基金会 Tax Foundation·税制研究。点击原文查阅全文。",
-      "tags": [
-        "美国",
-        "税制研究"
-      ],
-      "url": "https://taxfoundation.org/blog/restoring-the-iras-clean-energy-tax-credits-would-be-expensive-and-clutter-up-the-tax-code/"
     }
   ]
 }
