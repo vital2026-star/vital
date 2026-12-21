@@ -1,7 +1,106 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "count": 40,
   "archives": [
+    {
+      "date": "2026-12-21",
+      "juris": "中国内地",
+      "title": "软件企业和集成电路企业税费优惠政策指引",
+      "summary": "来源：国家税务总局·政策指引库（最新发布）。点击原文查阅全文。",
+      "tags": [
+        "税务总局",
+        "指引"
+      ],
+      "url": "http://www.chinatax.gov.cn/chinatax/n810219/n810744/c101947/common_list_rjqy.html"
+    },
+    {
+      "date": "2026-12-21",
+      "juris": "美国",
+      "title": "Restoring the 2021 Earned Income Tax Credit Expansion Could Cost $80 to $140 Billion",
+      "summary": "来源：美国税务基金会 Tax Foundation·税制研究。点击原文查阅全文。",
+      "tags": [
+        "美国",
+        "税制研究"
+      ],
+      "url": "https://taxfoundation.org/blog/arpa-eitc-expansion-cost-analysis/"
+    },
+    {
+      "date": "2026-12-21",
+      "juris": "美国",
+      "title": "Rental Housing Investment Act Would Add 640,000 New Homes and Grow the Economy",
+      "summary": "来源：美国税务基金会 Tax Foundation·税制研究。点击原文查阅全文。",
+      "tags": [
+        "美国",
+        "税制研究"
+      ],
+      "url": "https://taxfoundation.org/blog/rental-housing-investment-act-rhia-housing-supply-analysis/"
+    },
+    {
+      "date": "2026-12-21",
+      "juris": "美国",
+      "title": "Negative Economic Effects Outweigh Revenue from EU Digital Services Tax",
+      "summary": "来源：美国税务基金会 Tax Foundation·税制研究。点击原文查阅全文。",
+      "tags": [
+        "美国",
+        "税制研究"
+      ],
+      "url": "https://taxfoundation.org/research/all/eu/eu-digital-services-tax-economic-effects/"
+    },
+    {
+      "date": "2026-12-21",
+      "juris": "美国",
+      "title": "If AI Rapidly Automates Production Tasks, Expensing Will Grow the Economy Even More",
+      "summary": "来源：美国税务基金会 Tax Foundation·税制研究。点击原文查阅全文。",
+      "tags": [
+        "美国",
+        "税制研究"
+      ],
+      "url": "https://taxfoundation.org/blog/ai-automation-effects-full-expensing/"
+    },
+    {
+      "date": "2026-12-21",
+      "juris": "美国",
+      "title": "IRS updates the form exempt organizations use to report activities outside the US to improve transparency",
+      "summary": "来源：美国国税局 IRS·新闻稿。点击原文查阅全文。",
+      "tags": [
+        "IRS",
+        "美国"
+      ],
+      "url": "https://www.irs.gov/newsroom/irs-updates-the-form-exempt-organizations-use-to-report-activities-outside-the-us-to-improve-transparency"
+    },
+    {
+      "date": "2026-12-21",
+      "juris": "美国",
+      "title": "IRS reminder: Taxpayers can correct digital asset reporting errors",
+      "summary": "来源：美国国税局 IRS·新闻稿。点击原文查阅全文。",
+      "tags": [
+        "IRS",
+        "美国"
+      ],
+      "url": "https://www.irs.gov/newsroom/irs-reminder-taxpayers-can-correct-digital-asset-reporting-errors"
+    },
+    {
+      "date": "2026-12-21",
+      "juris": "美国",
+      "title": "IRS reminder: Get Ready now for 2027 filing season",
+      "summary": "来源：美国国税局 IRS·新闻稿。点击原文查阅全文。",
+      "tags": [
+        "IRS",
+        "美国"
+      ],
+      "url": "https://www.irs.gov/newsroom/irs-reminder-get-ready-now-for-2027-filing-season"
+    },
+    {
+      "date": "2026-12-21",
+      "juris": "美国",
+      "title": "IRS extends penalty relief for dyed diesel fuel reporting",
+      "summary": "来源：美国国税局 IRS·新闻稿。点击原文查阅全文。",
+      "tags": [
+        "IRS",
+        "美国"
+      ],
+      "url": "https://www.irs.gov/newsroom/irs-extends-penalty-relief-for-dyed-diesel-fuel-reporting"
+    },
     {
       "date": "2026-12-20",
       "juris": "中国内地",
@@ -342,105 +441,6 @@
         "英国"
       ],
       "url": "https://www.gov.uk/guidance/how-to-report-pillar-2-top-up-taxes"
-    },
-    {
-      "date": "2026-12-19",
-      "juris": "英国",
-      "title": "Guidance: Report Pillar 2 top-up taxes: service availability and issues",
-      "summary": "来源：英国税务及海关总署 HMRC·最新动态。点击原文查阅全文。",
-      "tags": [
-        "HMRC",
-        "英国"
-      ],
-      "url": "https://www.gov.uk/government/publications/report-pillar-2-top-up-taxes-service-availability-and-issues"
-    },
-    {
-      "date": "2026-12-19",
-      "juris": "英国",
-      "title": "Guidance: GloBE Information Return Filing and Exchange: Transitional approach",
-      "summary": "来源：英国税务及海关总署 HMRC·最新动态。点击原文查阅全文。",
-      "tags": [
-        "HMRC",
-        "英国"
-      ],
-      "url": "https://www.gov.uk/government/publications/global-information-return-filing-and-exchange-transitional-approach"
-    },
-    {
-      "date": "2026-12-19",
-      "juris": "英国",
-      "title": "Guidance: Detailed tax guidance for charities",
-      "summary": "来源：英国税务及海关总署 HMRC·最新动态。点击原文查阅全文。",
-      "tags": [
-        "HMRC",
-        "英国"
-      ],
-      "url": "https://www.gov.uk/government/publications/charities-detailed-guidance-notes"
-    },
-    {
-      "date": "2026-12-19",
-      "juris": "英国",
-      "title": "Guidance: Carbon Border Adjustment Mechanism (CBAM): technical guidance for monitoring, verifying and reporting emissions",
-      "summary": "来源：英国税务及海关总署 HMRC·最新动态。点击原文查阅全文。",
-      "tags": [
-        "HMRC",
-        "英国"
-      ],
-      "url": "https://www.gov.uk/government/publications/carbon-border-adjustment-mechanism-cbam-technical-guidance-for-monitoring-verifying-and-reporting-emissions"
-    },
-    {
-      "date": "2026-12-19",
-      "juris": "英国",
-      "title": "Economic Crime Supervision Handbook",
-      "summary": "来源：英国税务及海关总署 HMRC·最新动态。点击原文查阅全文。",
-      "tags": [
-        "HMRC",
-        "英国"
-      ],
-      "url": "https://www.gov.uk/hmrc-internal-manuals/economic-crime-supervision-handbook"
-    },
-    {
-      "date": "2026-12-19",
-      "juris": "英国",
-      "title": "Alcoholic Ingredients Relief (Excise Notice 41)",
-      "summary": "来源：英国税务及海关总署 HMRC·最新动态。点击原文查阅全文。",
-      "tags": [
-        "HMRC",
-        "英国"
-      ],
-      "url": "https://www.gov.uk/guidance/alcoholic-ingredients-relief-excise-notice-41"
-    },
-    {
-      "date": "2026-12-19",
-      "juris": "中国内地",
-      "title": "2019年度个人所得税综合所得年度汇算办税指引",
-      "summary": "来源：国家税务总局·政策指引库（最新发布）。点击原文查阅全文。",
-      "tags": [
-        "税务总局",
-        "指引"
-      ],
-      "url": "http://www.chinatax.gov.cn/chinatax/n363/c5147685/content.html"
-    },
-    {
-      "date": "2026-12-18",
-      "juris": "中国内地",
-      "title": "非居民企业源泉扣缴税收指引",
-      "summary": "来源：国家税务总局·政策指引库（最新发布）。点击原文查阅全文。",
-      "tags": [
-        "税务总局",
-        "指引"
-      ],
-      "url": "http://www.chinatax.gov.cn/download/pdf/fjmqy.pdf"
-    },
-    {
-      "date": "2026-12-18",
-      "juris": "中国内地",
-      "title": "退税减税降费政策操作指南",
-      "summary": "来源：国家税务总局·政策指引库（最新发布）。点击原文查阅全文。",
-      "tags": [
-        "税务总局",
-        "指引"
-      ],
-      "url": "http://www.chinatax.gov.cn/chinatax/n810341/n810825/c101434/c5175810/content.html"
     }
   ]
 }
