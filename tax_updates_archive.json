@@ -1,7 +1,106 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "count": 40,
   "archives": [
+    {
+      "date": "2026-12-27",
+      "juris": "英国",
+      "title": "Software developers providing entry summary declaration support",
+      "summary": "来源：英国税务及海关总署 HMRC·最新动态。点击原文查阅全文。",
+      "tags": [
+        "HMRC",
+        "英国"
+      ],
+      "url": "https://www.gov.uk/guidance/software-developers-providing-entry-summary-declaration-support"
+    },
+    {
+      "date": "2026-12-27",
+      "juris": "英国",
+      "title": "Software developers providing customs declaration software",
+      "summary": "来源：英国税务及海关总署 HMRC·最新动态。点击原文查阅全文。",
+      "tags": [
+        "HMRC",
+        "英国"
+      ],
+      "url": "https://www.gov.uk/guidance/list-of-software-developers-providing-customs-declaration-support"
+    },
+    {
+      "date": "2026-12-27",
+      "juris": "英国",
+      "title": "Guidance: Payroll Giving agencies approved by HMRC",
+      "summary": "来源：英国税务及海关总署 HMRC·最新动态。点击原文查阅全文。",
+      "tags": [
+        "HMRC",
+        "英国"
+      ],
+      "url": "https://www.gov.uk/government/publications/payroll-giving-approved-agencies"
+    },
+    {
+      "date": "2026-12-27",
+      "juris": "英国",
+      "title": "Guidance: Find software suppliers for the Excise Movement and Control System",
+      "summary": "来源：英国税务及海关总署 HMRC·最新动态。点击原文查阅全文。",
+      "tags": [
+        "HMRC",
+        "英国"
+      ],
+      "url": "https://www.gov.uk/government/publications/excise-movement-and-control-system-commercial-software-suppliers"
+    },
+    {
+      "date": "2026-12-27",
+      "juris": "英国",
+      "title": "Form: Apply for an advance of statutory maternity, paternity, adoption or shared parental pay",
+      "summary": "来源：英国税务及海关总署 HMRC·最新动态。点击原文查阅全文。",
+      "tags": [
+        "HMRC",
+        "英国"
+      ],
+      "url": "https://www.gov.uk/government/publications/statutory-pay-apply-for-advance-of-statutory-parental-paternal-adoption-and-maternity-pay"
+    },
+    {
+      "date": "2026-12-27",
+      "juris": "美国",
+      "title": "Effective Tax Rates Have Moved Closer to Statutory Rates",
+      "summary": "来源：美国税务基金会 Tax Foundation·税制研究。点击原文查阅全文。",
+      "tags": [
+        "美国",
+        "税制研究"
+      ],
+      "url": "https://taxfoundation.org/blog/global-effective-tax-rates-statutory/"
+    },
+    {
+      "date": "2026-12-27",
+      "juris": "美国",
+      "title": "After Amount A: Exploring the US Role in a Destination-Based Stabilizing Framework",
+      "summary": "来源：美国税务基金会 Tax Foundation·税制研究。点击原文查阅全文。",
+      "tags": [
+        "美国",
+        "税制研究"
+      ],
+      "url": "https://taxfoundation.org/research/all/global/destination-based-corporate-tax-pillar-one-amount-a/"
+    },
+    {
+      "date": "2026-12-27",
+      "juris": "美国",
+      "title": "2026 Tax Policy Year in Review: Tariffs, Wealth Taxes, and What’s Next in 2027",
+      "summary": "来源：美国税务基金会 Tax Foundation·税制研究。点击原文查阅全文。",
+      "tags": [
+        "美国",
+        "税制研究"
+      ],
+      "url": "https://taxfoundation.org/podcast/all/2026-tax-policy-review/"
+    },
+    {
+      "date": "2026-12-27",
+      "juris": "中国内地",
+      "title": "2023年延续优化创新实施的税费优惠政策指引",
+      "summary": "来源：国家税务总局·政策指引库（最新发布）。点击原文查阅全文。",
+      "tags": [
+        "税务总局",
+        "指引"
+      ],
+      "url": "http://www.chinatax.gov.cn/chinatax/c102418/common_list_2023sfyhzczy.html"
+    },
     {
       "date": "2026-12-26",
       "juris": "中国内地",
@@ -342,105 +441,6 @@
         "指引"
       ],
       "url": "http://www.chinatax.gov.cn/chinatax/n810341/n810825/c101434/c5206981/content.html"
-    },
-    {
-      "date": "2026-12-24",
-      "juris": "中国内地",
-      "title": "支持脱贫攻坚税收优惠政策指引",
-      "summary": "来源：国家税务总局·政策指引库（最新发布）。点击原文查阅全文。",
-      "tags": [
-        "税务总局",
-        "指引"
-      ],
-      "url": "http://www.chinatax.gov.cn/chinatax/n810219/n810744/n3439465/index.html"
-    },
-    {
-      "date": "2026-12-24",
-      "juris": "中国内地",
-      "title": "支持绿色发展税费优惠政策指引",
-      "summary": "来源：国家税务总局·政策指引库（最新发布）。点击原文查阅全文。",
-      "tags": [
-        "税务总局",
-        "指引"
-      ],
-      "url": "http://www.chinatax.gov.cn/chinatax/c102153/common_list_lsfz.html"
-    },
-    {
-      "date": "2026-12-24",
-      "juris": "中国内地",
-      "title": "支持疫情防控和经济社会发展税费优惠政策指引",
-      "summary": "来源：国家税务总局·政策指引库（最新发布）。点击原文查阅全文。",
-      "tags": [
-        "税务总局",
-        "指引"
-      ],
-      "url": "http://www.chinatax.gov.cn/chinatax/n810341/n810825/c101434/c5145863/content.html"
-    },
-    {
-      "date": "2026-12-24",
-      "juris": "中国内地",
-      "title": "支持教育事业发展税费优惠政策指引",
-      "summary": "来源：国家税务总局·政策指引库（最新发布）。点击原文查阅全文。",
-      "tags": [
-        "税务总局",
-        "指引"
-      ],
-      "url": "http://www.chinatax.gov.cn/chinatax/n810341/n810825/c101434/c5206982/content.html"
-    },
-    {
-      "date": "2026-12-24",
-      "juris": "中国内地",
-      "title": "支持小微企业和个体工商户发展税费优惠政策指引（1.0）",
-      "summary": "来源：国家税务总局·政策指引库（最新发布）。点击原文查阅全文。",
-      "tags": [
-        "税务总局",
-        "指引"
-      ],
-      "url": "http://www.chinatax.gov.cn/chinatax/n810341/n810825/c101434/c5210955/content.html"
-    },
-    {
-      "date": "2026-12-24",
-      "juris": "中国内地",
-      "title": "支持协调发展税费优惠政策指引",
-      "summary": "来源：国家税务总局·政策指引库（最新发布）。点击原文查阅全文。",
-      "tags": [
-        "税务总局",
-        "指引"
-      ],
-      "url": "http://www.chinatax.gov.cn/chinatax/n810341/n810825/c101434/c5210010/content.html"
-    },
-    {
-      "date": "2026-12-24",
-      "juris": "中国内地",
-      "title": "支持共享发展税费优惠政策指引",
-      "summary": "来源：国家税务总局·政策指引库（最新发布）。点击原文查阅全文。",
-      "tags": [
-        "税务总局",
-        "指引"
-      ],
-      "url": "http://www.chinatax.gov.cn/chinatax/n810341/n810825/c101434/c5210009/content.html"
-    },
-    {
-      "date": "2026-12-24",
-      "juris": "美国",
-      "title": "Treasury, IRS provide guidance for the Education Freedom Tax Credit",
-      "summary": "来源：美国国税局 IRS·新闻稿。点击原文查阅全文。",
-      "tags": [
-        "IRS",
-        "美国"
-      ],
-      "url": "https://www.irs.gov/newsroom/treasury-irs-provide-guidance-for-the-education-freedom-tax-credit"
-    },
-    {
-      "date": "2026-12-24",
-      "juris": "英国",
-      "title": "Statutory guidance: Reference Documents for The Customs Tariff (Preferential Trade Arrangements) (EU Exit) Regulations 2020",
-      "summary": "来源：英国税务及海关总署 HMRC·最新动态。点击原文查阅全文。",
-      "tags": [
-        "HMRC",
-        "英国"
-      ],
-      "url": "https://www.gov.uk/government/publications/reference-documents-for-the-customs-tariff-preferential-trade-arrangements-eu-exit-regulations-2020"
     }
   ]
 }
